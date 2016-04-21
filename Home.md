@@ -10,3 +10,4 @@ Desenvolvido em PHP, utilizando a versão 1.x do Zend Framework, tecnologia AJax
 
 * [[Material de estudo]]
 * [[Erros no ambiente]]
+* [[Deploy]]
