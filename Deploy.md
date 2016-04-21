@@ -9,3 +9,8 @@ Basicamente este software se utiliza de um arquivo em formato xml, chamado build
 A maneira mais fácil e rápida é baixar o arquivo phing-lastest.phar no diretório raiz do próprio projeto. Neste projeto, nesta etapa, mantemos versionada a última versão compatível com o arquivo build.xml, com o nome phing.phar.
 
 Download direto [phing-latest.phar](http://www.phing.info/get/phing-latest.phar)
+
+É necessário instalar também o plugin para GIT
+
+    pear install VersionControl_Git
+
