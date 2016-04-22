@@ -1,16 +1,21 @@
 ## Software para deploy
 
-O deploy deste projeto é automatizado utilizando-se o software [Phing](https://www.phing.info/) - https://www.phing.info/.
+O deploy deste projeto é automatizado utilizando-se o software Gulp, módulo de automatização sobre node.js.
 
-Basicamente este software se utiliza de um arquivo em formato xml, chamado build.xml, para executar uma série de tarefas, desde entrada de dados em linha de comando, até transferência de arquivos por FTP ou execução de comandos GIT.
+É necessário configuar um arquivo chamado `build.properties` no mesmo diretório onde o arquivo `gulp.js` está criado.
 
-### Instalando o Phing
+### Módulos necessários
 
-A maneira mais fácil e rápida é baixar o arquivo phing-lastest.phar no diretório raiz do próprio projeto. Neste projeto, nesta etapa, mantemos versionada a última versão compatível com o arquivo build.xml, com o nome phing.phar.
+Alguns módulos node.js são necessários serem instalados:
 
-Download direto [phing-latest.phar](http://www.phing.info/get/phing-latest.phar)
+* **gulp-bump**: Módulo para gravar alterações em arquivos de configuração
 
-É necessário instalar também o plugin para GIT
+    npm install gulp-bump --save
 
-    pear install VersionControl_Git
+* **yargs**: Módulo para tratar argumentos passados por linha de comando:
 
+    npm install yargs --save
+
+var gulpif = require('gulp-if');
+var ini = require('ini');
+var git = require('gulp-git');
