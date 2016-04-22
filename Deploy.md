@@ -16,6 +16,11 @@ Alguns módulos node.js são necessários serem instalados:
 
     npm install yargs --save
 
-var gulpif = require('gulp-if');
-var ini = require('ini');
+* **gulp-if**: Testes condicionais
+
+    npm install gulp-if --save
+
+* **ini**: Ler arquivos de configuração
+
+    npm install ini --save
 var git = require('gulp-git');
