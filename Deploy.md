@@ -23,4 +23,7 @@ Alguns módulos node.js são necessários serem instalados:
 * **ini**: Ler arquivos de configuração
 
     npm install ini --save
-var git = require('gulp-git');
+
+* **gulp-git**: Módulo para interagir com comandos git
+
+    npm install gulp-git --save
