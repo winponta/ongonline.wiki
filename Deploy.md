@@ -27,3 +27,7 @@ Alguns módulos node.js são necessários serem instalados:
 * **gulp-git**: Módulo para interagir com comandos git
 
     npm install gulp-git --save
+
+* **rsyncwrapper**: Módulo para sincronização rsync sobre ssh
+
+    npm install rsyncwrapper --save
