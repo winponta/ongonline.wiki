@@ -12,6 +12,10 @@ Alguns módulos node.js são necessários serem instalados:
 
     npm install gulp-bump --save
 
+* **gulp-util**: Módulo para saídas de log no console
+
+    npm install gulp-util --save
+
 * **yargs**: Módulo para tratar argumentos passados por linha de comando:
 
     npm install yargs --save
